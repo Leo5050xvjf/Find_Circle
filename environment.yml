@@ -1,0 +1,12 @@
+name: edcircles_gui
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - tk
+  - pillow
+  - numpy
+  - pip:
+      - opencv-contrib-python==4.13.0.92
+
